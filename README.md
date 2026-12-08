@@ -50,10 +50,22 @@ A Python-based bioinformatics project focused on processing and validating DNA s
 
 **Technologies:** Python 3.11, pytest
 
-### Blackout 🎮 
-A dystopian 3D game development project exploring interactive environments and computer graphics.
 
-**Technologies:** JavaScript, Three.js
+### Blackout 🎮
+
+A dystopian first-person 3D game developed using JavaScript and Three.js as part of a Computer Graphics and Visualization project. Players navigate an AI-controlled electrical substation, solve environmental puzzles and progress through three interconnected levels.
+
+**Key Features:**
+- **3D Environment:** Interactive environments built using Three.js, with lighting, shadows, fog and camera effects.
+- **Player Controls:** First-person movement using PointerLockControls, with sprinting and collision detection using axis-aligned bounding boxes (AABBs).
+- **AI State Machine:** An escalating AI behaviour system with five states: CALM, SUSPICIOUS, ALERT, HUNTING and LOCKDOWN.
+- **Interaction System:** Crosshair-based raycasting for interacting with environmental objects, including keypads, switches, notes and terminals.
+- **Custom GLSL Shaders:** Seven procedural shader materials, including environmental effects, holographic displays, AI corruption effects and full-screen visual effects.
+- **Multi-level Gameplay:** Three distinct levels featuring security-camera puzzles, terminal-based challenges and switch-sequence mechanics.
+- **Game Interface:** Loading screen, pause menu, HUD and restart functionality.
+
+**Technologies:** JavaScript, Three.js, GLSL, Vite
+
 
 ### WitsQuest 🃏 
 
