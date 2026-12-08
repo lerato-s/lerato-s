@@ -86,6 +86,37 @@ The game also features card duels, allowing players to compete against CPU oppon
 - **Database:** PostgreSQL (Supabase), accessed using `pg` and parameterized SQL queries
 - **Mapping:** Leaflet
 
+
+### Stokvel Management System 💰
+
+A collaborative full-stack web application developed for the Software Design (COMS3009A) module. The platform helps South African stokvel groups manage memberships, monthly contributions, payout schedules and meetings.
+
+**Key Features:**
+- User registration and JWT-based authentication.
+- Stokvel group and member management.
+- Payment integration through PayFast.
+- Automated FIFO payout scheduling.
+- Meeting management, agendas and minutes.
+- Email notifications and financial rate information.
+
+**Technologies:** React, JavaScript, Node.js, Express, MongoDB, Mongoose
+
+
+### Repository Analysis Tool (RAT) 📊
+
+A web-based Git repository analysis tool developed as part of a Software Design Project (COMS3011A) test. It analyses repository history and code changes, transforming development activity into interactive metrics and visualisations.
+
+**Key Features:**
+- Repository ingestion through ZIP uploads and remote Git URLs.
+- Commit-level analysis of additions, deletions, growth and code churn.
+- File, directory and contributor-level metrics.
+- Interactive dashboards with charts and data visualisations.
+- Filtering by repository, contributor, file and commit range.
+- Author identity grouping and merging.
+
+**Technologies:** Python, FastAPI, SQLite, React, TypeScript, Vite, ECharts, pytest
+
+
   
 ## 🌐 Let's Connect!
 
