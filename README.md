@@ -1,5 +1,5 @@
 
-<h1 align="center">Hey there, I'm Lerato! 👋</h1>
+<h1 align="center">Hey there, I'm Lerato! 👋🏽</h1>
 
 <h3 align="center">
   Computer Science Student | Software Development | Bioinformatics
@@ -118,7 +118,7 @@ A web-based Git repository analysis tool developed as part of a Software Design 
 
 
   
-## 🌐 Let's Connect!
+## Let's Connect! 🌐
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nondumiso-sikhumbana-489bb825b/">
