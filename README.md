@@ -38,27 +38,43 @@ I enjoy exploring different areas of computer science, learning new technologies
 ## Featured Projects
 
 ### DNA Sequence Analysis Toolkit 🧬
-A Python-based project exploring DNA sequence processing and fundamental bioinformatics operations.
 
-**Technologies:** Python, Pytest
+A Python-based bioinformatics project focused on processing and validating DNA sequences. The project explores fundamental concepts in computational biology while applying object-oriented programming, input validation and automated testing.
+
+**Implemented Features:**
+- DNA sequence normalisation, including whitespace removal and uppercase conversion.
+- Validation of DNA sequences using the four standard nucleotides (A, T, C and G).
+- Sequence length calculation.
+- Error handling for empty and invalid DNA sequences.
+- Automated unit testing using pytest.
+
+**Technologies:** Python 3.11, pytest
 
 ### Blackout 🎮 
 A dystopian 3D game development project exploring interactive environments and computer graphics.
 
 **Technologies:** JavaScript, Three.js
 
-### WitsQuest 💻
-A collaborative university software development project developed as part of a team.
+### WitsQuest 🃏 
 
-**Technologies:** Add project-specific technologies here.
+A location-based, Pokémon GO-inspired game developed for the Wits campus community. Players explore designated campus locations, participate in events, answer questions and collect cards of varying rarities.
 
-## 📊 GitHub Statistics
+The game also features card duels, allowing players to compete against CPU opponents or other users.
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+**Key Features:**
+- Location-based gameplay and campus exploration.
+- Interactive quizzes and event participation.
+- Collectible cards with different rarity levels.
+- Card battles against CPU opponents and other players.
 
+**Tech Stack:**
+- **Frontend:** Next.js
+- **Authentication:** Supabase Auth
+- **Backend:** Express.js REST API
+- **Database:** PostgreSQL (Supabase), accessed using `pg` and parameterized SQL queries
+- **Mapping:** Leaflet
+
+  
 ## 🌐 Let's Connect!
 
 <p align="center">
