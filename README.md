@@ -1,5 +1,5 @@
 
-<h1 align="center">Hey there, I'm Lerato! 👋🏽</h1>
+<h1 align="center">Hey there, I'm Lerato! </h1>
 
 <h3 align="center">
   Computer Science Student | Software Development | Bioinformatics
@@ -9,7 +9,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,50:4682B4,100:48C9B0&height=150&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=32&fontColor=ffffff&animation=fadeIn" />
 </p>
 
-## About Me 🌱
+## About Me 
 
 I'm a Computer Science student at the University of the Witwatersrand with an interest in software development, technology and computational biology.
 
@@ -21,7 +21,7 @@ I enjoy exploring different areas of computer science, learning new technologies
 - Building projects and expanding my technical skills. 
 - Head of Writing at the Wits Developer's Society. 
 
-## Technologies & Tools 🛠️
+## Technologies & Tools 
 
 ### Programming Languages
 
@@ -37,7 +37,7 @@ I enjoy exploring different areas of computer science, learning new technologies
 
 ## Featured Projects
 
-### DNA Sequence Analysis Toolkit 🧬
+### DNA Sequence Analysis Toolkit 
 
 A Python-based bioinformatics project focused on processing and validating DNA sequences. The project explores fundamental concepts in computational biology while applying object-oriented programming, input validation and automated testing.
 
@@ -51,7 +51,7 @@ A Python-based bioinformatics project focused on processing and validating DNA s
 **Technologies:** Python 3.11, pytest
 
 
-### Blackout 🎮
+### Blackout 
 
 A dystopian first-person 3D game developed using JavaScript and Three.js as part of a Computer Graphics and Visualization project. Players navigate an AI-controlled electrical substation, solve environmental puzzles and progress through three interconnected levels.
 
@@ -67,7 +67,7 @@ A dystopian first-person 3D game developed using JavaScript and Three.js as part
 **Technologies:** JavaScript, Three.js, GLSL, Vite
 
 
-### WitsQuest 🃏 
+### WitsQuest  
 
 A location-based, Pokémon GO-inspired game developed for the Wits campus community. Players explore designated campus locations, participate in events, answer questions and collect cards of varying rarities.
 
@@ -87,7 +87,7 @@ The game also features card duels, allowing players to compete against CPU oppon
 - **Mapping:** Leaflet
 
 
-### Stokvel Management System 💰
+### Stokvel Management System 
 
 A collaborative full-stack web application developed for the Software Design (COMS3009A) module. The platform helps South African stokvel groups manage memberships, monthly contributions, payout schedules and meetings.
 
@@ -102,7 +102,7 @@ A collaborative full-stack web application developed for the Software Design (CO
 **Technologies:** React, JavaScript, Node.js, Express, MongoDB, Mongoose
 
 
-### Repository Analysis Tool (RAT) 📊
+### Repository Analysis Tool (RAT) 
 
 A web-based Git repository analysis tool developed as part of a Software Design Project (COMS3011A) test. It analyses repository history and code changes, transforming development activity into interactive metrics and visualisations.
 
@@ -118,7 +118,7 @@ A web-based Git repository analysis tool developed as part of a Software Design 
 
 
   
-## Let's Connect! 🌐
+## Let's Connect! 
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nondumiso-sikhumbana-489bb825b/">
